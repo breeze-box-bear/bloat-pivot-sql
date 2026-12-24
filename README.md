@@ -1,0 +1,1 @@
+Zero-dependency SQL script that pivots dead-tuple ratios from a CSV path argument into an inline ASCII bar chart.
